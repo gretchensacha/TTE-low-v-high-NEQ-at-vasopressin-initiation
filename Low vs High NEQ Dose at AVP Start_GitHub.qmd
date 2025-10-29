@@ -1,3 +1,5 @@
+The below code is an R Quarto document. This requires cleaned and processed data from the three included data sources: MIMIC-IV, eICU-CRD, and CCF.
+
 ---
 title: "Low vs. High NEQ Dose at Vasopressin Initiation: an IPTW Evaluation"
 author: "Gretchen Sacha"
@@ -6757,5 +6759,6 @@ forester(left_side_data = fullforest[,1:3],
          arrow_labels = c("Low NEQ Better", "High NEQ Better"),
          file_path = "C:/Users/sachag/OneDrive - Cleveland Clinic/Desktop/Gretchen R Code/Research Projects/AVP IPTW NE Dose/fullforestplot.tiff")
 ```
+
 
 
